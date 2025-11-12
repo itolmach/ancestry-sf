@@ -1,0 +1,39 @@
+.info-banner {
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.info-banner-content {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #181a1c;
+}
+
+.info-icon {
+  font-size: 16px;
+}
+
+.close-banner {
+  margin-left: auto;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #757575;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-banner:hover {
+  color: #000;
+}
+

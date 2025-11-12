@@ -1,0 +1,142 @@
+.top-bar {
+  background-color: #000;
+  color: white;
+  height: 40px;
+}
+
+.top-bar-content {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  font-size: 14px;
+}
+
+.header {
+  background-color: white;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 20px 0;
+}
+
+.header-content {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  width: 80px;
+}
+
+.logo img {
+  height: 32px;
+  width: auto;
+  max-width: 100%;
+}
+
+.search-bars {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background-color: white;
+  flex: 1;
+}
+
+.search-field input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+}
+
+.search-icon,
+.location-icon,
+.calendar-icon {
+  font-size: 18px;
+}
+
+.dropdown-icon {
+  color: #757575;
+  font-size: 12px;
+}
+
+.search-button {
+  background-color: #6ba410;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 3px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.search-button:hover {
+  background-color: #5a8f0d;
+}
+
+.active-filters {
+  max-width: 1460px;
+  margin: 15px auto 0;
+  padding: 0 20px;
+  padding-left: calc(20px + 80px + 20px);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.remove-filter {
+  cursor: pointer;
+  font-size: 20px;
+  color: #757575;
+}
+
+.remove-filter:hover {
+  color: #000;
+}
+
+.clear-all {
+  background: none;
+  border: none;
+  color: #005c7d;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-left: auto;
+}
+
+.clear-all:hover {
+  color: #003d54;
+}
+
